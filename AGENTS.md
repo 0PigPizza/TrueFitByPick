@@ -1,10 +1,8 @@
 # TrueFitByPick project guidance
 
-TrueFitByPick can run as a standalone DOM preview (`index.html`, `style.css`, and `app.js`) or as an unpacked Helium extension (`manifest.json` and `background.js`). `README.md` explains both entry points. The user previously removed the test browser and its launcher, live-reload infrastructure, and desktop customizations. Do not recreate those unless requested.
+TrueFitByPick can run as a standalone DOM preview (`index.html` and `style.css`) or as an unpacked Helium extension (`manifest.json` and `background.js`). `README.md` explains both entry points. The user previously removed the test browser and its launcher, live-reload infrastructure, and desktop customizations. Do not recreate those unless requested.
 
-The product is named **TrueFitByPick**. Keep the interface very simple and mostly blank: one example heading, two buttons, a text field, and a toggle. These elements are placeholders for later replacement. Avoid decorative dashboards or extra sections.
-
-There are 20 theme choices. **Auto is an appearance setting, not a theme**. Appearance options are Auto, White, and Black. Auto follows light/dark preference. Theme appearances should match the selected light or dark mode; themes may support both. Do not add an accent color picker. Chrome does not generally expose its custom browser theme palette, so do not promise exact browser color matching.
+The product is named **TrueFitByPick**. The static home screen has a header, a photo area, and an outfit toolbar. All controls in the page are disabled placeholders. Keep the interface simple, and leave theme and appearance settings out until requested.
 
 The extension opens a separate portrait-oriented browser popup and caps its requested size at the display's available work area. On tiling desktops, the extension window should float while the browser remains tiled. A browser extension cannot guarantee floating under every window manager; desktop-specific setup may be necessary. Do not silently change the user's desktop settings or confuse the development browser window with the extension window.
 

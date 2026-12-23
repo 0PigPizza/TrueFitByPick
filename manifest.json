@@ -1,11 +1,21 @@
 {
   "manifest_version": 3,
   "name": "TrueFitByPick",
-  "version": "0.1.0",
-  "description": "Compare 20 themes in a compact window.",
+  "version": "0.2.0",
+  "description": "A static outfit preview interface in a compact window.",
   "permissions": ["system.display"],
+  "icons": {
+    "16": "icons/truefit-16.png",
+    "32": "icons/truefit-32.png",
+    "48": "icons/truefit-48.png",
+    "128": "icons/truefit-128.png"
+  },
   "action": {
-    "default_title": "Open TrueFitByPick"
+    "default_title": "Open TrueFitByPick",
+    "default_icon": {
+      "16": "icons/truefit-16.png",
+      "32": "icons/truefit-32.png"
+    }
   },
   "background": {
     "service_worker": "background.js"

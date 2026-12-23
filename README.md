@@ -1,6 +1,6 @@
 # TrueFitByPick
 
-A minimal interface for comparing 20 themes. Choose Auto, White, or Black under Appearance and select a theme from the list. Your choices are saved locally.
+A static outfit preview with a photo area and disabled controls.
 
 ## Open in Helium
 
@@ -10,4 +10,4 @@ A minimal interface for comparing 20 themes. Choose Auto, White, or Black under 
 
 The extension uses the same browser popup type as PickByFit and requests a 380 × 640 window, capped by the display's available work area when Helium reports it. The window manager decides whether the popup floats.
 
-You can also open `index.html` directly for the standalone preview. The heading, buttons, text field, and toggle are placeholders.
+You can also open `index.html` directly for the standalone preview. After updating an existing install, click **Reload** on the TrueFitByPick card at `chrome://extensions`, then reopen it from the toolbar.
